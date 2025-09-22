@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">appBadges</string>
+    <string name="name">Nome do Cliente</string>
+    <string name="email">email@client.com</string>
+    <string name="etName">Escreva seu nome</string>
+    <string name="etEmail">Escreva seu email</string>
+    <string name="btChange">Trocar</string>
+    <string name="btDn">Dia / Noite</string>
+    <string name="btEn">Inglês</string>
+</resources>

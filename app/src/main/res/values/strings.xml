@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">appBadges</string>
+    <string name="name">Client name</string>
+    <string name="email">email@client.com</string>
+    <string name="etName">Type your name</string>
+    <string name="etEmail">Type your email</string>
+    <string name="btChange">Change</string>
+    <string name="btDn">Day / Night</string>
+    <string name="btEn">English</string>
+</resources>
